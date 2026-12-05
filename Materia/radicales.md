@@ -1,0 +1,1 @@
+Su prefijo es «il»: es aquel compuesto que está por fuera de la cadena principal de carbonos.
