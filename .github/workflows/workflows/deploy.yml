@@ -3,12 +3,7 @@ name: Publicar Quartz en GitHub Pages
 on:
   push:
     branches:
-      name: Publicar Quartz en GitHub Pages
-
-on:
-  push:
-    branches:
-      - v4
+      - main
 
 permissions:
   contents: read
