@@ -52,7 +52,7 @@ $2H_2$ + O₂ $\rightarrow$ $2H_2O$
 
 ![[Pasted image 20261123143810.png]]
 
-## g a mol
+## gr a mol
 
 Solamente se debe usar una regla de tres para hacer la conversión, usando una relación según el caso, teniendo en cuenta los g dados y comparándolos con los moles de la molécula, para así sacar la cantidad de g/mol.
 
@@ -60,7 +60,7 @@ Solamente se debe usar una regla de tres para hacer la conversión, usando una r
 
 Es prácticamente como si fuese el tanteo para balancear la ecuación, siendo los moles los coeficientes de la molécula (como los 2 resaltados en rojo en la imagen); también se puede usar la regla de tres para establecer una relación.
 
-## g a mol a mol
+## gr a mol a mol
 
 Usa los factores de conversión para establecer una relación entre las sustancias a convertir para encontrar la x.
 
