@@ -2,7 +2,7 @@
 
 ***==El U.M.A. es igual al g.==***
 
-###### ***==g (a) $\leftrightarrow$ mol (a) $\leftrightarrow$ mol (b) $\leftrightarrow$ g (b)==***
+###### ***==gr (a) $\leftrightarrow$ mol (a) $\leftrightarrow$ mol (b) $\leftrightarrow$ gr (b)==***
 
 ## Tipos de reacciones
 
